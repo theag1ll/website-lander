@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Website Lander</title>
+    <style>
+        body, html {
+            margin: 0;
+            padding: 0;
+            height: 100%;
+            overflow: hidden; /* Prevents scrolling */
+        }
+        .container {
+            position: relative;
+            width: 100vw;
+            height: 100vh;
+            overflow: hidden;
+        }
+        .background-image {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-image: url('https://www.dropbox.com/scl/fi/fzb5ag2igv5qlbionozgm/Website-Lander_20250827_234308_0000.png?rlkey=nbhqld9hadaz45vzk9c5cr34u&st=7c2lktts&raw=1');
+            background-size: contain; /* Scales image to fit */
+            background-position: center;
+            background-repeat: no-repeat;
+            z-index: 1; /* Sets the image behind the carousel */
+        }
+        .carousel-overlay {
+            position: absolute;
+            top: 50.4%; /* Position carousel relative to the center of the image */
+            left: 27.5%;
+            transform: translate(-50%, -50%); /* Centers the carousel precisely */
+            z-index: 2; /* Puts the carousel in front of the image */
+            width: 32%; /* Adjust width to scale the carousel relative to the viewport */
+            /* Add specific positioning for your placeholder here if needed */
+        }
+        .canva-embed-container {
+            position: relative;
+            width: 100%;
+            height: 0;
+            padding-top: 150.1466%; /* This padding maintains the Canva aspect ratio */
+            box-shadow: 0 2px 8px 0 rgba(63,69,81,0.16);
+            margin-top: 1.6em;
+            margin-bottom: 0.9em;
+            overflow: hidden;
+            border-radius: 8px;
+            will-change: transform;
+        }
+        .canva-embed-container iframe {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            top: 0;
+            left: 0;
+            border: none;
+            padding: 0;
+            margin: 0;
+        }
+        .canva-design-link {
+            display: none; /* Hide the default Canva link */
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="background-image"></div>
+        <div class="carousel-overlay">
+            <div class="canva-embed-container">
+                <iframe loading="lazy" style="position: absolute; width: 100%; height: 100%; top: 0; left: 0; border: none; padding: 0; margin: 0;"
+                  src="https://www.canva.com/design/DAFU4mTe2Vc/view?embed" allowfullscreen="allowfullscreen" allow="fullscreen">
+                </iframe>
+            </div>
+                    </div>
+    </div>
+</body>
+</html>
